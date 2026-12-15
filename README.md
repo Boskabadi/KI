@@ -3,7 +3,6 @@ KI: Knowledge Interchange between deep learning and process dynamics
 
 Code, data and figures for the paper Knowledge Interchange Between Deep Learning and Process Dynamics in the Agentic AI Era: Physics-Informed Temporal Representation for Bioprocess Monitoring, Control, and Optimization.
 
-Mohammadreza Boskabadi and co-authors, Technical University of Denmark.
 
 The paper proposes one dimensionless number, Λ, that expresses the look-back window of a sequence model in units of a process time scale, and a procedure for choosing that time scale before any model is trained.
 
